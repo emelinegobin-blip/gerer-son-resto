@@ -123,3 +123,6 @@ h2,h3,.guide h3{text-wrap:balance}p{text-wrap:pretty}
 @media(max-width:820px){.photo-guide{height:200px}}
 .guide.gestion .visuel{background:linear-gradient(135deg,#d1fae5,#a7f3d0)}
 .guide.gestion .tag{background:#d1fae5;color:#047857}.guide.gestion:hover{border-color:#10b981;box-shadow:0 10px 30px -18px #10b98199}
+/* formulaire Tally plus compact : le texte du formulaire est réduit, la carte moins large */
+.corps .carte-pdf{max-width:560px;padding:18px 20px}
+.carte-pdf iframe.tally{zoom:.8}
